@@ -1,4 +1,4 @@
-Startup Scripts
+# Startup Scripts
 
 ```js
 const $Campfire = Java.loadClass('net.minecraft.world.level.block.CampfireBlock')
@@ -313,6 +313,7 @@ EasyNPCStartupEvents.registerObjective(event => {
 })
 ```
 
+# Server Scripts
 
 ```js
 const NPC_PRESET =
